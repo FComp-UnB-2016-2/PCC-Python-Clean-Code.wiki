@@ -3,8 +3,8 @@
 ### [Glossário](Glossário)
 
 [E](Letra-E) - [G](Letra-G) - [I](Letra-I) - [O](Letra-O) - [P](Letra-P) - [T](Letra-T)
-### Modelagem do negócio
 
+### Sprints
 > :white_check_mark: [Regras de Negócio](Regras-de-Negócio)  
 
 > :white_check_mark: [Modelo de domínio](Modelo de Domínio) 
