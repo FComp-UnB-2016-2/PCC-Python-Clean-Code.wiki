@@ -1,7 +1,9 @@
 ### Sprint 2
 E2|Blank line
 -----|------
-E301|expected 1 blank line, found 0
-E302|expected 2 blank lines, found 0
-E303|too many blank lines (3)
-E304|blank lines found after function decorator
+E201|espaço em branco após "("
+E202|espaço em branco antes de ")"
+E203|espaço em branco antes de ":"
+E211|espaço em branco antes de "("
+E221|múltiplos espaços antes de operadores
+E222|múltiplos espaços após de operadores
