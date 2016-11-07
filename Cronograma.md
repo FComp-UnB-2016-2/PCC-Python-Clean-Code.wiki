@@ -1,3 +1,15 @@
+##2.0 Cronograma Final
+Sprint|Marcos|Atividades
+------|------|----------
+0|17/08|Estudos e Iniciação do Compilador
+1|05/09|Implementação do CE (E3)
+2|03/10|Implementação do CE (E2)
+3|07/11|Implementação do CE (E1)
+4|24/11|Elaboração do vídeo
+-|31/11|Entrega e apresentação final
+
+
+##1.0 Cronograma Inicial
 Sprint|Marcos|Atividades
 ------|------|----------
 0|17/08|Estudos e Iniciação do Compilador
