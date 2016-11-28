@@ -1,5 +1,5 @@
 ### Sprint 2
-E2|Blank line
+E2|White Space
 -----|------
 E201|espaço em branco após "("
 E202|espaço em branco antes de ")"
